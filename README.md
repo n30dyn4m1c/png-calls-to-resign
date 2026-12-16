@@ -33,4 +33,4 @@ Two rows (ids 1 and 23) are marked `resigned`. Both are calls on Peter O'Neill i
 
 ## Corrections
 
-Missing a call, or spotted an error? Email nmalesa@upng.ac.pg, or [open an issue](https://github.com/n30dyn4m1c/png-calls-to-resign/issues/new) with a link to the news report.
+Missing a call, or spotted an error? Email neomalesa@protonmail.com, or [open an issue](https://github.com/n30dyn4m1c/png-calls-to-resign/issues/new) with a link to the news report.
